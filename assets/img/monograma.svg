@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="236 244 808 730" fill="none">
+  <title>Monograma SM — Susana Mascarenhas Beauty Clinic</title>
+  <defs>
+    <linearGradient id="sm-gold" x1="250" y1="250" x2="980" y2="960" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#C9975E"/>
+      <stop offset="32%" stop-color="#9A6633"/>
+      <stop offset="58%" stop-color="#D7AA75"/>
+      <stop offset="85%" stop-color="#8B582A"/>
+      <stop offset="100%" stop-color="#B9844E"/>
+    </linearGradient>
+  </defs>
+  <g fill="url(#sm-gold)">
+    <path d="M620 288V418H615C605 345 560 258 470 257 395 257 345 300 343 352 341 420 420 460 500 490 600 528 690 575 690 655 690 705 668 740 645 760L638 754C662 730 668 700 666 680 660 610 560 595 460 545 360 497 304 455 304 385 304 300 375 252 470 252 520 252 570 264 620 288Z"/>
+    <path d="M447 570C490 590 545 665 625 735 735 830 850 945 1035 953 880 972 750 915 640 825 560 760 500 650 458 592Z"/>
+    <path d="M449 572H463V845C463 895 500 918 545 922V927H374V922C415 918 449 895 449 845Z"/>
+    <path d="M675 793 841 455 850 463 686 800Z"/>
+    <path d="M843 454H960V460C915 462 895 490 895 530V840C895 890 925 920 978 923V927H850L815 905C835 890 846 870 846 840V476Z"/>
+  </g>
+  <path d="M642 757C590 815 515 838 440 838 330 838 246 775 246 695 246 615 320 561 400 561 425 561 440 566 452 575" stroke="url(#sm-gold)" stroke-width="8" stroke-linecap="round"/>
+</svg>

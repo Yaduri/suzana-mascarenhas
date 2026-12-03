@@ -1,0 +1,8 @@
+# Material da cliente e notas internas: ficam só no computador
+*.pdf
+WhatsApp Image*
+PLANEJAMENTO.md
+
+# Ferramentas
+.claude/
+.impeccable/
